@@ -1,11 +1,10 @@
-#include "qwmainwind.h"
+#include "masterview.h"
 #include <QApplication>
 
 int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
-    QWMainWind w;
+    MasterView w;
     w.show();
-
     return a.exec();
 }
